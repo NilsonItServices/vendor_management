@@ -1,0 +1,78 @@
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background-color: #1e3a8a; /* Primary Blue */
+  color: white;
+  position: fixed;
+  left: 0;
+  top: 0;
+  padding: 20px;
+  box-sizing: border-box;
+  /* 🎯 Add subtle box-shadow for depth */
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2); 
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-item {
+  margin: 15px 0;
+}
+
+.sidebar-item a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+  
+  /* 🎯 Add space for the active bar on the left */
+  border-left: 4px solid transparent; 
+}
+
+/* Hover State */
+.sidebar-item a:hover {
+  background: #162c6a;
+}
+
+/* 🎯 NEW: Active State Styling */
+.sidebar-item a.active {
+  background: #162c6a; /* Darker background color */
+  font-weight: 700; /* Bolder font for emphasis */
+  color: #fff; /* Ensure text is white */
+  
+  /* 🎯 The solid color bar on the left */
+  border-left-color: #34d399; /* A bright, contrasting color (e.g., bright green/teal) */
+}
+
+/* 🎯 NEW: Active Icon State (Makes the icon white when active) */
+.sidebar-item a.active .sidebar-icon {
+    /* Optional: Make the icon color pure white when active */
+    color: white !important; 
+}
+
+.sidebar-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+/* Individual Icon Colors (Keep these as is) */
+.dashboard-icon  { color: #4caf50; }
+.vendor-icon     { color: #2196f3; }
+.contract-icon   { color: #ff9800; }
+.po-icon         { color: #e91e63; }
+.about-us-icon   { color: #9c27b0; }

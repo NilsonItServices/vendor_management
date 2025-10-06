@@ -1,0 +1,186 @@
+/* Container for the entire PO page */
+.po-container {
+    padding: 20px;
+}
+
+.po-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.po-actions-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.po-search-box, .po-status-filter {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: white;
+    color: #333;
+}
+
+.po-add-btn {
+    background: #1e3a8a;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.po-add-btn:hover {
+    background: #163270;
+}
+
+/* Styles for the PO table */
+.table-container {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+    overflow: hidden;
+}
+
+.po-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.po-table thead {
+    background: #1e3a8a;
+    color: white;
+}
+
+.po-table th,
+.po-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.po-table tbody tr:hover {
+    background-color: #e0e0e0;
+}
+
+.po-table tbody .odd-row {
+    background-color: #f0f0f0;
+}
+
+.po-table tbody .even-row {
+    background-color: #ffffff;
+}
+
+.po-empty {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+.po-btn {
+    padding: 6px 12px;
+    margin: 0 4px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.po-btn.edit {
+    background: #1a56fd;
+    color: white;
+}
+
+.po-btn.edit:hover {
+    background: #2d6df7;
+}
+
+.po-btn.delete {
+    background: #e63946;
+    color: white;
+}
+
+.po-btn.delete:hover {
+    background: #f70707;
+}
+
+.po-analysis-link {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    font-weight: 600;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    color: #333;
+}
+
+/* ------------------------------------- */
+/* Styles for Purchase Order Analysis page */
+/* ------------------------------------- */
+
+.po-analysis-page {
+    padding: 20px;
+}
+
+.analysis-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.analysis-header h2 {
+    color: #000;
+    margin: 0;
+}
+
+.back-link {
+    color: #1e3a8a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #1e3a8a;
+    transition: background-color 0.2s ease;
+}
+
+.back-link:hover {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+.chart-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.chart-card h3 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* This is the part that was missing to handle the table's column widths. */
+.po-table th:nth-child(9),
+.po-table td:nth-child(9) {
+    width: 12%; 
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

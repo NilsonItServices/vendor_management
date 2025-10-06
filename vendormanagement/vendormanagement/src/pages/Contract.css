@@ -1,0 +1,159 @@
+/* Contract.css */
+
+.contracts-container {
+  padding: 20px;
+}
+
+.contracts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.table-container {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.contracts-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.contracts-filter {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  background-color: white;
+  color: #333;
+}
+
+.contracts-search-box {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+.contracts-analysis-button {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.add-contract-btn {
+  background: #1e3a8a;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contracts-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.contracts-table thead {
+  background: #1e3a8a;
+  color: white;
+}
+
+.contracts-table th,
+.contracts-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.contracts-table tbody tr:hover {
+  background-color: #e0e0e0;
+}
+
+.contracts-table tbody .odd-row {
+  background-color: #f0f0f0;
+}
+
+.contracts-table tbody .even-row {
+  background-color: #ffffff;
+}
+
+.edit-btn {
+  margin-right: 8px;
+  background: #2563eb;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ------------------------------------- */
+/* Styles for Contract Analysis page */
+/* ------------------------------------- */
+
+.contract-analysis-page {
+  padding: 20px;
+}
+
+.analysis-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.analysis-header h2 {
+  color: #000;
+  margin: 0;
+}
+
+.back-link {
+  color: #1e3a8a;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #1e3a8a;
+  transition: background-color 0.2s ease;
+}
+
+.back-link:hover {
+  background-color: #1e3a8a;
+  color: white;
+}
+
+.chart-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto; /* ✅ Fix to center the chart */
+}
+
+.chart-card h3 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 20px;
+}

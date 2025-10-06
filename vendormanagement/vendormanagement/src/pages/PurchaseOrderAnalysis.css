@@ -1,0 +1,44 @@
+.po-analysis-page {
+  padding: 20px;
+}
+
+.analysis-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.analysis-header h2 {
+  color: #000; /* Changed to black */
+  margin: 0;
+}
+
+.back-link {
+  color: #1e3a8a;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #1e3a8a;
+  transition: background-color 0.2s ease;
+}
+
+.back-link:hover {
+  background-color: #1e3a8a;
+  color: white;
+}
+
+.chart-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+}
+
+.chart-card h3 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 20px;
+}

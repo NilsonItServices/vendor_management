@@ -1,0 +1,281 @@
+/* AboutUs.css */
+
+.about-us-page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 40px);
+  width: 100%;
+}
+
+.page-content {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+  color: #333;
+  flex: 1;
+}
+
+/* --- Section Styling --- */
+.about-section,
+.why-choose-us-section,
+.testimonials-section {
+  padding: 40px 0;
+  margin-bottom: 0;
+}
+
+.about-section {
+  text-align: center;
+  background-color: #f0f4f8;
+  border-radius: 10px;
+  padding: 60px 40px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.about-title {
+  color: #1e3a8a;
+  font-size: 2.8em;
+  margin-bottom: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.about-description {
+  color: #4a5568;
+  font-size: 1.15em;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* --- Why Choose Us Section --- */
+.why-choose-us-section {
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.section-title {
+  color: #1e3a8a;
+  font-size: 2.4em;
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+.why-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.why-card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  width: 45%;
+  max-width: 450px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.why-icon {
+  font-size: 4em;
+  color: #0ea5e9;
+  margin-bottom: 20px;
+}
+
+.why-card h3 {
+  margin-top: 0;
+  color: #1e3a8a;
+  font-size: 1.4em;
+  margin-bottom: 15px;
+}
+
+.why-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* --- Testimonials Section --- */
+.testimonials-section {
+  text-align: center;
+  background-color: #f0f4f8;
+  border-radius: 10px;
+  padding: 60px 0;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.testimonials-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.testimonial-card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  width: 45%;
+  max-width: 500px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-card h3 {
+  margin-top: 0;
+  color: #1f64b1;
+  font-size: 1.3em;
+  margin-bottom: 10px;
+}
+
+.testimonial-card p {
+  font-style: italic;
+  color: #555;
+  line-height: 1.6;
+  font-size: 0.9em;
+}
+
+/* --- New Contact Section Styles */
+.contact-section {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 30px 20px;
+    margin-top: 60px;
+    box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    /* These negative margins are the key to stretching the element */
+    margin-left: -20px;
+    margin-right: -20px;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-title {
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+    font-weight: 600;
+}
+
+.contact-info-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    text-align: center;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-item p,
+.contact-item a {
+    margin: 0;
+    font-size: 1em;
+    color: white;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+.contact-icon {
+    font-size: 1.4em;
+    color: #22c55e;
+}
+
+.social-media {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 20px;
+}
+
+.social-icon {
+    font-size: 2.2em;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #0ea5e9;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 992px) {
+  .about-title {
+    font-size: 2.2em;
+  }
+  .about-description {
+    font-size: 1.05em;
+  }
+  .section-title {
+    font-size: 2em;
+  }
+  .why-card, .testimonial-card {
+    width: 80%;
+    max-width: 450px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-us-page {
+    padding: 15px;
+  }
+  .about-section,
+  .why-choose-us-section,
+  .testimonials-section {
+    padding: 30px 0;
+  }
+  .about-title {
+    font-size: 1.8em;
+  }
+  .about-description {
+    font-size: 0.9em;
+  }
+  .section-title {
+    font-size: 1.6em;
+  }
+  .why-card, .testimonial-card {
+    width: 100%;
+  }
+  .why-icon {
+    font-size: 2.5em;
+  }
+}
+
+@media (max-width: 600px) {
+    .contact-info-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .contact-item {
+        justify-content: flex-start;
+        align-self: stretch;
+    }
+    .social-media {
+        margin-left: 0;
+    }
+}

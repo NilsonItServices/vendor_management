@@ -1,0 +1,146 @@
+.vendors-page {
+  padding: 20px;
+  position: relative; 
+  overflow: hidden;
+  /* 🛑 All background image and overlay CSS has been removed to fix the error. */
+}
+
+/* 🎯 NEW: Style for the background container we'll add in JSX */
+.vendors-background-wrapper {
+  position: relative;
+  /* This ensures the wrapper spans the entire page content area */
+  width: 100%;
+  height: 100%;
+}
+
+.vendor-bg-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.1; /* Faded effect for the image */
+  z-index: 1; /* Send to the back */
+}
+
+.vendors-content-container {
+  position: relative;
+  z-index: 5; /* Ensure content is on top of the background */
+}
+
+.vendors-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.table-container {
+  background-color: white; 
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.add-btn {
+  background: #1e3a8a;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.analysis-link-btn {
+  background: white;
+  color: #000;
+  font-weight: bold;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.vendors-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.vendors-table thead {
+  background: #1e3a8a;
+  color: white;
+}
+
+.vendors-table th,
+.vendors-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.vendors-table tbody tr:hover {
+  background-color: #e0e0e0;
+}
+
+.vendors-table tbody .odd-row {
+  background-color: #f0f0f0;
+}
+
+.vendors-table tbody .even-row {
+  background-color: #ffffff;
+}
+
+.edit-btn {
+  margin-right: 8px;
+  background: #2563eb;
+  color: white;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #dc2626;
+  color: white;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.no-vendors {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+}
+
+.vendors-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  position: relative;
+}
+
+.vendors-filter {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  position: relative;
+}
+
+.vendors-search-box {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  color: #333;
+  position: relative;
+}

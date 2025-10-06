@@ -1,0 +1,102 @@
+/* Wrapper - full page center */
+.po-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f7f7fb;
+}
+
+/* Card */
+.po-box {
+  width: 460px;
+  padding: 26px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.po-title {
+  color: #060912;
+  text-align: center;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* Form */
+.po-form {
+  display: grid;
+  gap: 14px;
+}
+
+/* Labels */
+.po-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Inputs + Selects */
+.po-form input,
+.po-form select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.po-form input[readonly] {
+  background: #f8f8f8;
+  border: 1px solid #eee;
+}
+
+/* Two-column grid */
+.po-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* Vendor info */
+.vendor-info {
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.vendor-info.preferred {
+  color: #0a7a0a;
+}
+
+.vendor-info.non-preferred {
+  color: #aa5500;
+}
+
+/* Submit button */
+.po-submit {
+  width: 100%;
+  padding: 12px;
+  background: #1e3a8a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.po-submit:disabled {
+  background: #9bb0d9;
+  cursor: not-allowed;
+}
+
+.po-submit:hover:not(:disabled) {
+  background: #162c6a;
+}

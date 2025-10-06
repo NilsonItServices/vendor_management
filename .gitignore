@@ -1,0 +1,15 @@
+# Dependencies
+/FE/node_modules
+/BE/node_modules
+*.zip
+*.rar
+# Build folders
+/FE/dist
+/FE/build
+/BE/dist
+/BE/build
+
+# Environment variables (Sensitive Data)
+.env
+.env.local
+*.log

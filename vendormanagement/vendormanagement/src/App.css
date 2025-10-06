@@ -1,0 +1,45 @@
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    
+    /* 🎯 UPDATED: Change to a subtle off-white/light gray */
+    background-color: #F7F8FC; 
+    
+    margin-left: 240px;
+    margin-top: 60px;
+    box-sizing: border-box;
+
+    /* --- WATERMARK SETUP --- */
+    position: relative; /* Essential: anchors the watermark element */
+    overflow: hidden;   /* Essential: hides edges of the rotated watermark */
+}
+
+/* ------------------------------------------------------------- */
+/* WATERMARK STYLING (MUST BE A SEPARATE CSS BLOCK)              */
+/* ------------------------------------------------------------- */
+
+.main-content::before {
+    content: "VENDOR MANAGEMENT"; /* The watermark text */
+    position: absolute;
+    top: 50%; /* Center vertically */
+    left: 50%; /* Center horizontally */
+    
+    /* Centers the text and rotates it diagonally */
+    transform: translate(-50%, -50%) rotate(-30deg); 
+    
+    /* Styling for a subtle, faded effect */
+    font-size: 8vw; /* Large size, scales with screen width */
+    font-weight: 900;
+    color: rgba(0, 0, 0, 0.05); /* Extremely subtle black color (5% opacity) */
+    text-transform: uppercase;
+    
+    /* Prevents it from blocking clicks/selection on actual content */
+    pointer-events: none; 
+    white-space: nowrap; 
+    z-index: 1; /* Keeps it in the background */
+}
